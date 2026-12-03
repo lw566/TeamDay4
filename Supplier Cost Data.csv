@@ -1,0 +1,52 @@
+﻿Component,Unit of measure,Supplier,Cost per unit (GBP),Currently used supplier,Lead time (days),Minimum order quantity (units),Maximum monthly supply (units)
+ABS plastic,kg,Northstar Materials,4.54,Yes,13,25,2500
+ABS plastic,kg,Aurora Industrial,4.1,No,23,50,2500
+ABS plastic,kg,Glacier Materials,5.46,No,10,25,5000
+Aluminium,kg,Polar Supply Co,5.65,No,16,25,2500
+Aluminium,kg,Snowcap Manufacturing,5.13,No,24,50,2500
+Aluminium,kg,Holly & Co Materials,6.98,Yes,6,25,5000
+Cardboard,kg,Frostline Trading,1.23,No,16,25,2500
+Cardboard,kg,WinterWorks Supply,1.11,Yes,26,50,2500
+Cardboard,kg,Evergreen Components,1.49,No,7,25,5000
+copper,kg,Glacier Materials,8.29,No,14,25,2500
+copper,kg,Northstar Materials,7.41,No,26,50,2500
+copper,kg,Aurora Industrial,10.14,Yes,10,25,5000
+cotton thread,metre,Holly & Co Materials,0.036,No,12,500,15000
+cotton thread,metre,Polar Supply Co,0.031,No,24,1000,15000
+cotton thread,metre,Snowcap Manufacturing,0.041,Yes,10,500,30000
+ink,litre,Evergreen Components,14.02,No,13,10,800
+ink,litre,Frostline Trading,11.92,Yes,24,20,800
+ink,litre,WinterWorks Supply,16.63,No,5,10,1600
+Nylon,kg,Aurora Industrial,4.95,No,12,25,2500
+Nylon,kg,Glacier Materials,4.31,No,25,50,2500
+Nylon,kg,Northstar Materials,6.12,Yes,6,25,5000
+paint,litre,Snowcap Manufacturing,9.44,No,16,10,800
+paint,litre,Holly & Co Materials,8.5,No,25,20,800
+paint,litre,Polar Supply Co,10.9,Yes,9,10,1600
+paper,kg,WinterWorks Supply,1.93,No,12,25,2500
+paper,kg,Evergreen Components,1.64,Yes,24,50,2500
+paper,kg,Frostline Trading,2.26,No,7,25,5000
+plastic eyes,pair,Northstar Materials,0.18,No,16,100,8000
+plastic eyes,pair,Aurora Industrial,0.16,Yes,27,200,8000
+plastic eyes,pair,Glacier Materials,0.22,No,6,100,16000
+Polyester fabric,kg,Polar Supply Co,4.25,No,13,25,2500
+Polyester fabric,kg,Snowcap Manufacturing,3.66,No,27,50,2500
+Polyester fabric,kg,Holly & Co Materials,4.9,Yes,11,25,5000
+polyester stuffing,kg,Frostline Trading,2.54,Yes,15,25,2500
+polyester stuffing,kg,WinterWorks Supply,2.12,No,26,50,2500
+polyester stuffing,kg,Evergreen Components,2.96,No,9,25,5000
+PVC plastic,kg,Glacier Materials,3.68,No,11,25,2500
+PVC plastic,kg,Northstar Materials,3.23,Yes,23,50,2500
+PVC plastic,kg,Aurora Industrial,4.38,No,10,25,5000
+rubber,kg,Holly & Co Materials,3.15,No,11,25,2500
+rubber,kg,Polar Supply Co,2.77,No,22,50,2500
+rubber,kg,Snowcap Manufacturing,3.75,Yes,8,25,5000
+silicon,kg,Evergreen Components,16.44,No,10,25,2500
+silicon,kg,Frostline Trading,13.65,No,24,50,2500
+silicon,kg,WinterWorks Supply,18.53,Yes,5,25,5000
+steel,kg,Aurora Industrial,2.43,Yes,13,25,2500
+steel,kg,Glacier Materials,2.05,No,23,50,2500
+steel,kg,Northstar Materials,2.77,No,10,25,5000
+Wood,kg,Snowcap Manufacturing,2.25,Yes,14,25,2500
+Wood,kg,Holly & Co Materials,1.96,No,22,50,2500
+Wood,kg,Polar Supply Co,2.79,No,7,25,5000
