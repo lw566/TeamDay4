@@ -1,3 +1,6 @@
+# Alternative
+Make a Christmas game!
+
 # Group 1 - Marketing
 
 It's close to Christmas, and there isn't much time to change production plans. How can Santa maximise the joy children experience from the presents he delivers through effective marketing campaigns?
