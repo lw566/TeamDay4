@@ -25,3 +25,6 @@ Marketing Campaign Types.csv
 Marketing Toy Categories.csv
 Children Data.csv
 Toy Data Revised.csv
+
+## Advanced
+Consider: changing campaign effectiveness, allowing peole to change data, managing access, ways to extend the capability.
